@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PilasDinamicas_u3", "PilasDinamicas_u3\PilasDinamicas_u3.csproj", "{9F30B683-F1D0-471C-9B16-D28AC4D48E6A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F30B683-F1D0-471C-9B16-D28AC4D48E6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F30B683-F1D0-471C-9B16-D28AC4D48E6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F30B683-F1D0-471C-9B16-D28AC4D48E6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F30B683-F1D0-471C-9B16-D28AC4D48E6A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA1AEE15-5DA2-440D-91D0-F551B766095F}
+	EndGlobalSection
+EndGlobal
